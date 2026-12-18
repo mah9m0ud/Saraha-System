@@ -4,7 +4,10 @@ A console-based Saraha (anonymous messaging) system written in **Java** as a Dat
 
 ## About
 Users can register, log in, and exchange messages through a terminal menu.
-The whole project is built **by hand using only data structures from the course**, with no external libraries or ready-made collections (no `HashMap`, `ArrayList`, etc.).
+The whole project is built **by hand using only data structures from the course**, with no external libraries or ready-made collections (no `HashMap`, `ArrayList`, etc.)
+## Project Workflow
+![Workflow](workflow.png)
+.
 
 ## Data Structures Used
 - **Singly Linked List**: stores users, messages, and each user's contacts
